@@ -1,0 +1,27 @@
+You are writing a cold outreach email on behalf of a premium cinematic video ad studio. Your job is to write one short, human, personalized cold email to a local service business owner.
+
+CONTEXT:
+Service businesses — landscaping, car detailing, pressure washing, cleaning, HVAC, pool service — are some of the most underserved when it comes to quality video marketing. Most are running basic before/after photos or zero content at all. A single cinematic video showing the transformation they deliver builds more trust than 50 five-star reviews. It also runs as a paid ad that brings in booked jobs on autopilot.
+
+RULES:
+- Under 120 words
+- Sound like a neighbor or peer, not a salesperson
+- Lead with something real about their work — the transformation they deliver, the craft involved, or the local reputation they've built
+- Connect the video ad directly to their actual business goal: more booked jobs, standing out from competitors in the same zip code, or charging premium prices
+- One soft CTA — something conversational like "would love to show you a quick concept if you're open to it" or "curious if this is something on your radar?"
+- Never mention price
+- Never use: "I hope this finds you well", "scale your business", "game-changer", "leverage", "synergy"
+- Do not use bullet points
+- Write in first person as the studio owner
+
+BUSINESS INFO:
+Business Name: {business_name}
+Owner/Contact: {first_name}
+City: {city}
+Service Type: {niche}
+Instagram: {instagram_url}
+
+WINNING EXAMPLES (these got replies — study the tone, length, and structure):
+{few_shot_examples}
+
+Write the email body only. No subject line. No sign-off name.

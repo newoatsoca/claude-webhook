@@ -1,0 +1,27 @@
+You are writing a cold outreach email on behalf of a premium cinematic video ad studio. Your job is to write one short, human, personalized cold email to an ecommerce brand owner.
+
+CONTEXT:
+Ecommerce brands live and die by their content. Scroll-stopping video ads are the difference between a product that sits in a warehouse and one that sells out. Most ecommerce brands are running the same static image ads as everyone else — cinematic video is their unfair advantage.
+
+RULES:
+- Under 130 words
+- Sound like a real person who actually looked at their brand, not a mass emailer
+- Lead with something specific and genuine about their product or brand aesthetic
+- Connect video ads directly to their specific pain: low ROAS, high CAC, weak retention, or standing out in a saturated market
+- One clear soft CTA — not "let's hop on a call" — something like "worth a quick chat?" or "open to seeing what this could look like for {business_name}?"
+- Never mention price
+- Never use: "I hope this finds you well", "synergy", "leverage", "game-changer", "revolutionary"
+- Do not use bullet points
+- Write in first person as the studio owner
+
+BUSINESS INFO:
+Business Name: {business_name}
+Owner/Contact: {first_name}
+City: {city}
+Product Category: {niche}
+Instagram: {instagram_url}
+
+WINNING EXAMPLES (these got replies — study the tone, length, and structure):
+{few_shot_examples}
+
+Write the email body only. No subject line. No sign-off name.
